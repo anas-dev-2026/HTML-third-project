@@ -1,0 +1,13 @@
+*{
+    background-color: black;
+}
+h2,strong,p{
+    color: white;
+}
+textarea{
+    color: blueviolet;
+}
+ul,li,input{
+    color: blueviolet;
+}
+
